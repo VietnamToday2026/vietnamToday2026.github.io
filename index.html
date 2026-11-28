@@ -38,8 +38,11 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
 .fx-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}
 .fx-actions button{border:0;border-radius:999px;padding:12px 18px;background:var(--forest);color:#fff;font-size:12px;font-weight:800}
 .fx-actions button.secondary{background:#edf2ec;color:var(--forest)}
-.fx-actions button.whatsapp{background:#25D366;color:#fff}
-.fx-actions button:disabled{opacity:.6;cursor:wait}
+.fx-control-to{grid-template-columns:1fr}
+.fx-actions .fx-whatsapp{width:100%;background:#1d6554;color:#fff;padding:15px 20px;font-size:14px;box-shadow:0 8px 20px #1d655422}
+.fx-actions .fx-whatsapp:hover{background:#164e42}
+.fx-summary strong{font-size:13px;line-height:1.4}
+
 .fx-summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
 .fx-summary div{background:#f6f8f4;border-radius:13px;padding:13px;font-size:11px;color:var(--muted);line-height:1.5}
 .fx-summary strong{display:block;color:var(--forest);font-size:17px;margin-top:4px}
@@ -82,38 +85,39 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
 </div></div></section>
 <section class="section real"><div class="wrap real-grid"><div><div class="kicker">Настоящие моменты</div><h2>Вьетнам — это эмоции, которые остаются с вами</h2><p>В вашем архиве — море, островные впечатления, встречи с животными и моменты путешествий. Мы выбрали эти кадры, чтобы показать атмосферу отдыха, а не просто перечислить названия экскурсий.</p><ul><li>Живые фотографии из вашего архива</li><li>Подбор маршрута под ваши интересы</li><li>Связь с менеджером до бронирования</li></ul><a class="btn" href="https://wa.me/84931607346">Подобрать маршрут →</a></div><div class="real-photo"><img src="images/Coral Trip — южные острова.webp" alt="Южные острова Вьетнама"></div></div></section>
 
-<section class="section currency-section" id="currency">
+<section class="section" id="currency">
   <div class="wrap">
     <div class="section-head">
       <div class="kicker">Финансовая помощь туристам</div>
       <h2>Обмен валюты во Вьетнаме</h2>
-      <p>Пересчитайте деньги перед поездкой и прочитайте короткую памятку, которая поможет подготовиться к обмену в Нячанге.</p>
+      <p>Выберите валюту и сумму — отправьте запрос актуального курса напрямую нашему менеджеру в WhatsApp.</p>
     </div>
     <div class="currency-layout">
       <div class="fx-card">
-        <h3>Конвертер валют</h3>
-        <p class="fx-status" id="fx-status" aria-live="polite">Загружаем справочный курс…</p>
-        <label class="fx-label" for="fx-amount">У меня</label>
+        <h3>Запросить курс обмена</h3>
+        <p class="fx-status" id="fx-status" aria-live="polite">Укажите, какую валюту хотите обменять и какую получить. Менеджер сообщит актуальный курс и условия.</p>
+        <label class="fx-label" for="fx-amount">Сумма, которую хотите обменять</label>
         <div class="fx-control">
-          <input id="fx-amount" type="number" min="0" step="any" value="100" inputmode="decimal" aria-label="Сумма для конвертации">
-          <select id="fx-from" aria-label="Исходная валюта">
-            <option value="USD" selected>USD</option><option value="VND">VND</option><option value="RUB">RUB</option><option value="EUR">EUR</option><option value="KZT">KZT</option><option value="KRW">KRW</option>
+          <input id="fx-amount" type="number" min="0.01" step="any" value="100" inputmode="decimal" aria-label="Сумма для запроса курса" placeholder="Введите сумму">
+          <select id="fx-from" aria-label="Валюта, которую отдаёте">
+            <option value="USD" selected>USD</option><option value="VND">VND</option><option value="RUB">RUB</option><option value="EUR">EUR</option><option value="KZT">KZT</option><option value="KRW">KRW</option><option value="CNY">CNY</option><option value="THB">THB</option>
           </select>
         </div>
         <button class="fx-swap" type="button" id="fx-swap" aria-label="Поменять валюты местами">↕ Поменять валюты</button>
-        <label class="fx-label" for="fx-result">Получаю (примерно)</label>
-        <div class="fx-control">
-          <input id="fx-result" type="text" readonly value="—" aria-label="Результат конвертации">
-          <select id="fx-to" aria-label="Валюта результата">
-            <option value="VND" selected>VND</option><option value="USD">USD</option><option value="RUB">RUB</option><option value="EUR">EUR</option><option value="KZT">KZT</option><option value="KRW">KRW</option>
+        <label class="fx-label" for="fx-to">Валюта, которую хотите получить</label>
+        <div class="fx-control fx-control-to">
+          <select id="fx-to" aria-label="Валюта, которую хотите получить">
+            <option value="VND" selected>VND</option><option value="USD">USD</option><option value="RUB">RUB</option><option value="EUR">EUR</option><option value="KZT">KZT</option><option value="KRW">KRW</option><option value="CNY">CNY</option><option value="THB">THB</option>
           </select>
         </div>
-        <div class="fx-actions"><button type="button" id="fx-refresh">Обновить курс</button><button type="button" class="whatsapp" id="fx-whatsapp">Отправить курс в WhatsApp</button><button type="button" class="secondary" id="fx-ask">Уточнить обмен в Telegram</button></div>
-        <div class="fx-summary">
-          <div>1 USD ≈<strong id="fx-usd-vnd">— VND</strong></div>
-          <div>1 RUB ≈<strong id="fx-rub-vnd">— VND</strong></div>
+        <div class="fx-actions">
+          <button type="button" id="fx-ask" class="fx-whatsapp">Узнать курс в WhatsApp ↗</button>
         </div>
-        <p class="fx-disclaimer">Справочный онлайн-курс, не предложение обмена и не курс конкретного пункта. Фактический курс, комиссия и доступность наличных могут отличаться. Перед операцией уточните итоговую сумму. Данные: <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>.</p>
+        <div class="fx-summary">
+          <div>Курс<strong>Уточнит менеджер</strong></div>
+          <div>Расчёт<strong>Без автоматической конвертации</strong></div>
+        </div>
+        <p class="fx-disclaimer">Курс обмена не рассчитывается автоматически и не отображается на сайте. Отправьте запрос — менеджер ответит по актуальному курсу, наличию валюты и возможной комиссии. Отправка сообщения произойдёт только после вашего подтверждения в WhatsApp.</p>
       </div>
       <article class="currency-article">
         <div class="kicker">Памятка туристу</div>
@@ -127,7 +131,7 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
           <li>Сохраните чек или подтверждение операции, если его выдают.</li>
         </ol>
         <div class="article-note">Правила валютных операций во Вьетнаме могут меняться. Проверяйте разрешение конкретного обменного пункта и актуальные требования перед обменом. Не ориентируйтесь только на самый высокий курс из объявления.</div>
-        <a class="btn" href="https://t.me/Vietnam_today2026" target="_blank" rel="noopener">Спросить в Telegram →</a>
+        <a class="btn" href="https://wa.me/84931607346" target="_blank" rel="noopener">Спросить в WhatsApp →</a>
       </article>
     </div>
   </div>
@@ -157,93 +161,35 @@ function openModal(name){selected=name;document.getElementById("modal-tour").tex
 function closeModal(){document.getElementById("modal").classList.remove("show")}
 function sendRequest(){const n=document.getElementById("client-name").value,d=document.getElementById("client-date").value,c=document.getElementById("client-count").value,note=document.getElementById("client-note").value;const msg=`Здравствуйте! Хочу узнать детали и забронировать экскурсию: ${selected}. Имя: ${n||"не указано"}. Дата: ${d||"не указана"}. Количество человек: ${c||"не указано"}. Пожелания: ${note||"нет"}.`;window.open("https://wa.me/84931607346?text="+encodeURIComponent(msg),"_blank")}
 
-// Currency converter: rates are fetched from a public USD-base exchange-rate endpoint.
-let fxRates = null;
-let fxLastUpdated = "не указано";
-function fxNumber(value, currency) {
-  const digits = currency === "VND" ? 0 : 2;
-  return Number(value).toLocaleString("ru-RU", {maximumFractionDigits: digits});
-}
-function calculateFx() {
-  const amount = Number(document.getElementById("fx-amount").value);
-  const from = document.getElementById("fx-from").value;
-  const to = document.getElementById("fx-to").value;
-  const result = document.getElementById("fx-result");
-  if (!fxRates || !Number.isFinite(amount) || amount < 0 || !fxRates[from] || !fxRates[to]) {
-    result.value = "—";
+// Currency exchange request: no online conversion or rate calculation.
+function sendFxRequest(){
+  const amountField=document.getElementById("fx-amount");
+  const amount=amountField.value.trim();
+  const from=document.getElementById("fx-from").value;
+  const to=document.getElementById("fx-to").value;
+  const status=document.getElementById("fx-status");
+  if(!amount || !Number.isFinite(Number(amount)) || Number(amount)<=0){
+    status.textContent="Пожалуйста, введите сумму больше нуля.";
+    amountField.focus();
     return;
   }
-  result.value = fxNumber((amount / fxRates[from]) * fxRates[to], to);
-}
-async function loadFxRates() {
-  const status = document.getElementById("fx-status");
-  const button = document.getElementById("fx-refresh");
-  status.textContent = "Обновляем справочный курс…";
-  button.disabled = true;
-  try {
-    const response = await fetch("https://open.er-api.com/v6/latest/USD", {cache: "no-store"});
-    if (!response.ok) throw new Error("Rate service response: " + response.status);
-    const data = await response.json();
-    if (data.result !== "success" || !data.rates || !data.rates.USD || !data.rates.VND) throw new Error("Rates unavailable");
-    fxRates = data.rates;
-    const updated = data.time_last_update_utc ? new Date(data.time_last_update_utc) : null;
-    fxLastUpdated = updated && !Number.isNaN(updated.getTime())
-      ? updated.toLocaleString("ru-RU", {dateStyle:"short", timeStyle:"short", timeZone:"Asia/Ho_Chi_Minh"}) + " (время Вьетнама)"
-      : "не указано";
-    status.textContent = "Справочный курс USD-база" + (updated && !Number.isNaN(updated.getTime()) ? " · обновлён " + updated.toLocaleString("ru-RU", {dateStyle:"short", timeStyle:"short", timeZone:"Asia/Ho_Chi_Minh"}) + " (Нячанг)" : "") + ". Источник: open.er-api.com.";
-    document.getElementById("fx-usd-vnd").textContent = fxNumber(fxRates.VND, "VND") + " VND";
-    document.getElementById("fx-rub-vnd").textContent = fxRates.RUB ? fxNumber(fxRates.VND / fxRates.RUB, "VND") + " VND" : "нет данных";
-    calculateFx();
-  } catch (error) {
-    status.textContent = "Не удалось загрузить онлайн-курс. Попробуйте обновить позже; обменный курс уточняйте непосредственно перед операцией.";
-    document.getElementById("fx-result").value = "—";
-  } finally {
-    button.disabled = false;
+  if(from===to){
+    status.textContent="Выберите две разные валюты: какую отдаёте и какую хотите получить.";
+    document.getElementById("fx-to").focus();
+    return;
   }
+  const formattedAmount=Number(amount).toLocaleString("ru-RU",{maximumFractionDigits:6});
+  const message=`Здравствуйте! Подскажите, пожалуйста, актуальный курс обмена.\n\nХочу обменять: ${formattedAmount} ${from}.\nХочу получить: ${to}.\nКакой сейчас курс и какая сумма получится? Есть ли комиссия и валюта в наличии?\n\nСпасибо!`;
+  const url="https://wa.me/84931607346?text="+encodeURIComponent(message);
+  window.open(url,"_blank","noopener,noreferrer");
+  status.textContent="Запрос подготовлен в WhatsApp. Проверьте сообщение и нажмите «Отправить».";
 }
-document.getElementById("fx-amount").addEventListener("input", calculateFx);
-document.getElementById("fx-from").addEventListener("change", calculateFx);
-document.getElementById("fx-to").addEventListener("change", calculateFx);
-document.getElementById("fx-swap").addEventListener("click", () => {
-  const from = document.getElementById("fx-from");
-  const to = document.getElementById("fx-to");
-  const old = from.value;
-  from.value = to.value;
-  to.value = old;
-  calculateFx();
+document.getElementById("fx-swap").addEventListener("click",()=>{
+  const from=document.getElementById("fx-from");
+  const to=document.getElementById("fx-to");
+  const old=from.value;from.value=to.value;to.value=old;
 });
-document.getElementById("fx-refresh").addEventListener("click", loadFxRates);
-function sendFxToWhatsApp() {
-  const amount = document.getElementById("fx-amount").value;
-  const from = document.getElementById("fx-from").value;
-  const to = document.getElementById("fx-to").value;
-  const result = document.getElementById("fx-result").value || "—";
-  const amountText = amount && Number.isFinite(Number(amount)) && Number(amount) >= 0
-    ? fxNumber(Number(amount), from) + " " + from
-    : "сумма не указана";
-  const lines = [
-    "Здравствуйте! Хочу уточнить актуальный курс обмена валюты во Вьетнаме.",
-    "",
-    "Расчёт на сайте Vietnam Today:",
-    amountText + " ≈ " + result + " " + to,
-    ""
-  ];
-  if (fxRates && fxRates.USD && fxRates.VND) {
-    lines.push("Справочно: 1 USD ≈ " + fxNumber(fxRates.VND, "VND") + " VND");
-    if (fxRates.RUB) lines.push("1 RUB ≈ " + fxNumber(fxRates.VND / fxRates.RUB, "VND") + " VND");
-    lines.push("Обновлено: " + fxLastUpdated);
-  } else {
-    lines.push("Онлайн-курс не загрузился — пожалуйста, сообщите актуальный курс.");
-  }
-  lines.push("", "Это справочный онлайн-курс; фактический курс обмена и комиссия могут отличаться.");
-  const url = "https://wa.me/84931607346?text=" + encodeURIComponent(lines.join("\n"));
-  window.open(url, "_blank", "noopener,noreferrer");
-}
-document.getElementById("fx-whatsapp").addEventListener("click", sendFxToWhatsApp);
-document.getElementById("fx-ask").addEventListener("click", () => {
-  window.open("https://t.me/Vietnam_today2026", "_blank", "noopener");
-});
-loadFxRates();
+document.getElementById("fx-ask").addEventListener("click",sendFxRequest);
 
 render();
 </script>
