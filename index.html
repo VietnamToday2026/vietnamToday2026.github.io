@@ -21,12 +21,45 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
 .modal{position:fixed;inset:0;background:#071d19bb;z-index:60;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-card{width:min(480px,100%);background:#fff;border-radius:22px;padding:28px;position:relative}.modal-card h2{font:700 29px "Playfair Display",serif;margin:0 35px 10px 0}.modal-card p{color:var(--muted);font-size:13px;line-height:1.6}.modal-card label{display:block;font-size:12px;font-weight:700;margin:13px 0 6px}.modal-card input,.modal-card textarea{width:100%;padding:12px;border:1px solid #d8dfd9;border-radius:10px}.modal-card textarea{min-height:75px;resize:vertical}.close{position:absolute;right:18px;top:16px;border:0;background:#edf1ed;border-radius:50%;width:34px;height:34px;font-size:20px}
 @media(max-width:900px){.grid{grid-template-columns:repeat(2,1fr)}.hero-layout{grid-template-columns:1fr 0.8fr}.hero-visual{height:420px}.offer{grid-template-columns:1fr}.offer-price{font-size:38px}.features{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:620px){.nav{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--forest);padding:20px;flex-direction:column;align-items:flex-start}nav.show{display:flex}.navbtn{display:none}.menu{display:block}.hero-layout{grid-template-columns:1fr;gap:0;padding:42px 0 30px}.hero-inner{padding:15px 0 0}.hero h1{font-size:51px}.hero p{font-size:15px}.hero-visual{height:300px;margin-top:0}.proof{gap:12px;margin-top:26px}.section{padding:58px 0}.grid{grid-template-columns:1fr}.tour-img{height:220px}.features{grid-template-columns:1fr 1fr}.feature{padding:17px}.offer{padding:24px}.offer h2{font-size:27px}.offer ul{columns:1}.real-grid,.contact-grid{grid-template-columns:1fr;gap:25px}.contact h2,.real h2{font-size:35px}.real-photo{height:290px}.float-wa{right:12px;bottom:12px}.toolbar{align-items:stretch}.search{max-width:none}.filters{overflow-x:auto;flex-wrap:nowrap;padding-bottom:5px}.filter{white-space:nowrap}}
+
+/* Currency converter and travel money blog */
+.currency-section{background:#e9eee7}
+.currency-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:stretch}
+.fx-card,.currency-article{background:#fff;border:1px solid #e3e9e2;border-radius:22px;padding:28px;box-shadow:0 12px 32px #173b2c0b}
+.fx-card h3,.currency-article h3{font:700 25px "Playfair Display",serif;margin:0 0 10px;color:var(--forest)}
+.fx-status{font-size:12px;color:var(--muted);margin:0 0 20px;line-height:1.5}
+.fx-label{display:block;font-size:12px;font-weight:800;margin:13px 0 7px}
+.fx-control{display:grid;grid-template-columns:minmax(0,1fr) 100px;gap:9px}
+.fx-control input,.fx-control select{min-width:0;width:100%;border:1px solid #d9dfd9;background:#fbfcfa;border-radius:12px;padding:14px;color:var(--ink);outline:none}
+.fx-control input:focus,.fx-control select:focus{border-color:var(--forest2)}
+.fx-control input{font-size:18px;font-weight:700}
+.fx-control input[readonly]{background:#f1f5ef;color:var(--forest)}
+.fx-swap{display:block;margin:12px auto;border:1px solid #d9dfd9;border-radius:999px;background:#fff;padding:9px 16px;color:var(--forest);font-size:12px;font-weight:800}
+.fx-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:17px}
+.fx-actions button{border:0;border-radius:999px;padding:12px 18px;background:var(--forest);color:#fff;font-size:12px;font-weight:800}
+.fx-actions button.secondary{background:#edf2ec;color:var(--forest)}
+.fx-actions button.whatsapp{background:#25D366;color:#fff}
+.fx-actions button:disabled{opacity:.6;cursor:wait}
+.fx-summary{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:20px}
+.fx-summary div{background:#f6f8f4;border-radius:13px;padding:13px;font-size:11px;color:var(--muted);line-height:1.5}
+.fx-summary strong{display:block;color:var(--forest);font-size:17px;margin-top:4px}
+.fx-disclaimer{font-size:11px;color:var(--muted);line-height:1.65;margin:17px 0 0}
+.currency-article{display:flex;flex-direction:column;justify-content:center}
+.currency-article .kicker{margin-bottom:8px}
+.currency-article p,.currency-article li{font-size:13px;line-height:1.75;color:#64746b}
+.currency-article ol{padding-left:20px;margin:10px 0 16px}
+.currency-article li{padding-left:3px;margin:7px 0}
+.currency-article .article-note{background:#f4f6f1;border-radius:13px;padding:14px;font-size:12px;line-height:1.65;color:#5d6b62;margin-top:8px}
+.currency-article .btn{align-self:flex-start;margin-top:15px}
+@media(max-width:900px){.currency-layout{grid-template-columns:1fr}}
+@media(max-width:620px){.fx-card,.currency-article{padding:21px}.fx-control{grid-template-columns:minmax(0,1fr) 92px}.fx-summary{grid-template-columns:1fr 1fr}}
+
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="brand" href="#" aria-label="Vietnam Today — на главную"><img class="brand-logo" src="https://cdn4.telesco.pe/file/Lcgl0JuX9rV3Ls3IT8fFRcq86NE7qHhb2zqLjUmmR1hm-e-dQbpvt--cU_5co8LjMSa5dtav2JWqqCARPbzNfYGM2O_tfgFk8fHFvAJM45PZN_Mbj-HTSdp6XO0W8D4Wed5ARkvL79mKWwHUK5olGcR40N7WPd_ndcsw-Qc6ZQfq5RFskzsAAOSBhb1dLFlRgwA-t-QCdPWOdTVZ6qusdiLZHGGLGJhHyJn8Xh1XcuCnCPqeN4bb-NViDVxPnTQL9FLyng_8wHbGm0AmguSfDuSwOcyzQbUMeyTT4J7zmi901mloZafZcUaEg22O_vYrfRaZ30lQR5CCPNqODtGprQ.jpg" alt="Логотип Vietnam Today"><span class="brand-copy">VIETNAM TODAY<small>TRAVEL · NHA TRANG</small></span></a>
-<nav id="nav"><a href="#tours">Экскурсии</a><a href="#why">Почему мы</a><a href="#combo">Комбо</a><a href="#contacts">Контакты</a></nav>
+<a class="brand" href="#" aria-label="Vietnam Today — на главную"><img class="brand-logo" src="images/vietnam-today-logo.jpg" alt="Логотип Vietnam Today" referrerpolicy="no-referrer" onerror="this.onerror=null;this.style.display='none'"><span class="brand-copy">VIETNAM TODAY<small>TRAVEL · NHA TRANG</small></span></a>
+<nav id="nav"><a href="#tours">Экскурсии</a><a href="#why">Почему мы</a><a href="#combo">Комбо</a><a href="#currency">Обмен валют</a><a href="#contacts">Контакты</a></nav>
 <a class="navbtn" href="https://wa.me/84931607346">Подобрать экскурсию</a><button class="menu" onclick="document.getElementById('nav').classList.toggle('show')" aria-label="Меню">☰</button>
 </div></header>
 <section class="hero"><div class="wrap hero-layout">
@@ -48,13 +81,65 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
 <div class="feature"><div class="emoji">💱</div><h3>Помощь туристам</h3><p>Экскурсии, обмен валюты и помощь с организационными вопросами во Вьетнаме.</p></div>
 </div></div></section>
 <section class="section real"><div class="wrap real-grid"><div><div class="kicker">Настоящие моменты</div><h2>Вьетнам — это эмоции, которые остаются с вами</h2><p>В вашем архиве — море, островные впечатления, встречи с животными и моменты путешествий. Мы выбрали эти кадры, чтобы показать атмосферу отдыха, а не просто перечислить названия экскурсий.</p><ul><li>Живые фотографии из вашего архива</li><li>Подбор маршрута под ваши интересы</li><li>Связь с менеджером до бронирования</li></ul><a class="btn" href="https://wa.me/84931607346">Подобрать маршрут →</a></div><div class="real-photo"><img src="images/Coral Trip — южные острова.webp" alt="Южные острова Вьетнама"></div></div></section>
+
+<section class="section currency-section" id="currency">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Финансовая помощь туристам</div>
+      <h2>Обмен валюты во Вьетнаме</h2>
+      <p>Пересчитайте деньги перед поездкой и прочитайте короткую памятку, которая поможет подготовиться к обмену в Нячанге.</p>
+    </div>
+    <div class="currency-layout">
+      <div class="fx-card">
+        <h3>Конвертер валют</h3>
+        <p class="fx-status" id="fx-status" aria-live="polite">Загружаем справочный курс…</p>
+        <label class="fx-label" for="fx-amount">У меня</label>
+        <div class="fx-control">
+          <input id="fx-amount" type="number" min="0" step="any" value="100" inputmode="decimal" aria-label="Сумма для конвертации">
+          <select id="fx-from" aria-label="Исходная валюта">
+            <option value="USD" selected>USD</option><option value="VND">VND</option><option value="RUB">RUB</option><option value="EUR">EUR</option><option value="KZT">KZT</option><option value="KRW">KRW</option>
+          </select>
+        </div>
+        <button class="fx-swap" type="button" id="fx-swap" aria-label="Поменять валюты местами">↕ Поменять валюты</button>
+        <label class="fx-label" for="fx-result">Получаю (примерно)</label>
+        <div class="fx-control">
+          <input id="fx-result" type="text" readonly value="—" aria-label="Результат конвертации">
+          <select id="fx-to" aria-label="Валюта результата">
+            <option value="VND" selected>VND</option><option value="USD">USD</option><option value="RUB">RUB</option><option value="EUR">EUR</option><option value="KZT">KZT</option><option value="KRW">KRW</option>
+          </select>
+        </div>
+        <div class="fx-actions"><button type="button" id="fx-refresh">Обновить курс</button><button type="button" class="whatsapp" id="fx-whatsapp">Отправить курс в WhatsApp</button><button type="button" class="secondary" id="fx-ask">Уточнить обмен в Telegram</button></div>
+        <div class="fx-summary">
+          <div>1 USD ≈<strong id="fx-usd-vnd">— VND</strong></div>
+          <div>1 RUB ≈<strong id="fx-rub-vnd">— VND</strong></div>
+        </div>
+        <p class="fx-disclaimer">Справочный онлайн-курс, не предложение обмена и не курс конкретного пункта. Фактический курс, комиссия и доступность наличных могут отличаться. Перед операцией уточните итоговую сумму. Данные: <a href="https://www.exchangerate-api.com" target="_blank" rel="noopener">Rates By Exchange Rate API</a>.</p>
+      </div>
+      <article class="currency-article">
+        <div class="kicker">Памятка туристу</div>
+        <h3>Как обменять деньги в Нячанге спокойнее</h3>
+        <p>Несколько простых проверок помогут избежать неприятных сюрпризов при обмене валюты во время отдыха.</p>
+        <ol>
+          <li>Выбирайте банк или пункт, который официально уполномочен обменивать валюту.</li>
+          <li>До передачи денег уточните курс покупки или продажи именно для вашей валюты.</li>
+          <li>Попросите посчитать итоговую сумму и заранее спросите о комиссии.</li>
+          <li>Пересчитайте полученные купюры и проверьте сумму до того, как уйдёте.</li>
+          <li>Сохраните чек или подтверждение операции, если его выдают.</li>
+        </ol>
+        <div class="article-note">Правила валютных операций во Вьетнаме могут меняться. Проверяйте разрешение конкретного обменного пункта и актуальные требования перед обменом. Не ориентируйтесь только на самый высокий курс из объявления.</div>
+        <a class="btn" href="https://t.me/Vietnam_today2026" target="_blank" rel="noopener">Спросить в Telegram →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="section contact" id="contacts"><div class="wrap contact-grid"><div><div class="eyebrow">Давайте спланируем ваш отдых</div><h2>Ваш Вьетнам<br>начинается с сообщения</h2><p>Расскажите, сколько дней вы отдыхаете и что вам интересно. Поможем сориентироваться по экскурсиям и ответим на вопросы.</p><div class="contact-links"><a href="https://wa.me/84931607346">Написать в WhatsApp</a><a href="https://t.me/Vietnam_today2026">Telegram</a><a href="https://www.instagram.com/vietnam_today2026/">Instagram</a></div></div><div class="details"><div class="detail"><small>Телефон / WhatsApp</small>+84 93 160 73 46</div><div class="detail"><small>Telegram</small>@Vietnam_today2026</div><div class="detail"><small>Instagram</small>@vietnam_today2026</div></div></div></section>
 </main>
-<footer class="footer"><div class="wrap"><span><img src="https://cdn4.telesco.pe/file/Lcgl0JuX9rV3Ls3IT8fFRcq86NE7qHhb2zqLjUmmR1hm-e-dQbpvt--cU_5co8LjMSa5dtav2JWqqCARPbzNfYGM2O_tfgFk8fHFvAJM45PZN_Mbj-HTSdp6XO0W8D4Wed5ARkvL79mKWwHUK5olGcR40N7WPd_ndcsw-Qc6ZQfq5RFskzsAAOSBhb1dLFlRgwA-t-QCdPWOdTVZ6qusdiLZHGGLGJhHyJn8Xh1XcuCnCPqeN4bb-NViDVxPnTQL9FLyng_8wHbGm0AmguSfDuSwOcyzQbUMeyTT4J7zmi901mloZafZcUaEg22O_vYrfRaZ30lQR5CCPNqODtGprQ.jpg" alt="" style="width:28px;height:28px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:8px;border:1px solid var(--gold)">© 2026 VIETNAM TODAY · NHA TRANG</span><span>Цены в USD. Актуальность, детали и наличие мест уточняйте перед бронированием.</span></div></footer>
+<footer class="footer"><div class="wrap"><span><img src="images/vietnam-today-logo.jpg" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.style.display='none'" style="width:28px;height:28px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:8px;border:1px solid var(--gold)">© 2026 VIETNAM TODAY · NHA TRANG</span><span><a href="#currency">Обмен валюты</a> · Цены в USD. Актуальность, детали и наличие мест уточняйте перед бронированием.</span></div></footer>
 <a class="float-wa" href="https://wa.me/84931607346">WhatsApp ↗</a>
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-card"><button class="close" onclick="closeModal()" aria-label="Закрыть">×</button><h2>Заявка на экскурсию</h2><p id="modal-tour">Заполните несколько деталей — откроется WhatsApp с готовым сообщением для менеджера.</p><label>Ваше имя</label><input id="client-name" placeholder="Как к вам обращаться?"><label>Желаемая дата</label><input id="client-date" type="date"><label>Количество человек</label><input id="client-count" type="number" min="1" placeholder="Например, 2"><label>Пожелания или вопросы</label><textarea id="client-note" placeholder="Например, едем с ребёнком"></textarea><button class="book" style="margin-top:17px" onclick="sendRequest()">Продолжить в WhatsApp →</button></div></div>
 <script>
-const tours = [["Далат (эксклюзивная прогулка)", "Далат", "Прогулка и знакомство с атмосферой горного Далата. Хороший вариант, чтобы сменить морские пейзажи на горные виды и неспешный ритм.", 35, 30, "Далат (эксклюзивная прогулка).jpg"], ["Супер Далат", "Далат", "Путешествие в знаменитый горный город. Выбирайте этот маршрут, если хочется увидеть другую сторону Вьетнама.", 45, 35, "Супер Далат.jpg"], ["Далат The Best", "Далат", "Маршрут для знакомства с Далатом и его яркими впечатлениями. Подойдёт тем, кто хочет посвятить день этому городу.", 49, 39, "Далат The Best.jpg"], ["Далат all in", "Далат", "Лучшие места Далата в одной поездке. Вариант для тех, кто хочет насыщенного знакомства с городом за один день.", 58, 45, "Далат all in.jpg"], ["Далат 2 дня", "Далат", "Два дня для знакомства с горным Вьетнамом без спешки одного дня. Возможность глубже прочувствовать атмосферу Далата.", 99, 75, "Далат 2 дня.jpg"], ["Фанранг — семейная поездка", "Природа", "Семейная поездка в Фанранг с возможностью увидеть капибар. Необычный вариант для отдыха с детьми.", 45, 35, "Фанранг.jpg"], ["Фуйен", "Природа", "Поездка в провинцию Фуйен — для тех, кто хочет увидеть новые пейзажи и открыть для себя ещё одну сторону Вьетнама.", 40, 30, "Фуйен.jpeg"], ["Северные острова: Орхидея + Обезьяний остров", "Море", "Морское направление с посещением острова Орхидей и Обезьяньего острова. День среди островных пейзажей и тропической природы.", 35, 25, "Северные острова Орхидея + Обезьяний остров.jpg"], ["Sea Adventure — 2 острова", "Море", "Морское приключение с посещением двух островов и снорклингом. Для тех, кто хочет провести день на воде и увидеть подводный мир.", 40, 30, "Sea Adventure — 2 острова.jpg"], ["Янгбей", "Природа", "Поездка в природный парк Янгбей: водопады, зелень, крокодилы и горячие источники. Сочетание впечатлений для любителей природы.", 32, 24, "Янгбей.jpg"], ["Бахо + пляж Зоклет", "Природа", "Два разных настроения в одной поездке: природные водопады Бахо и отдых на пляже Зоклет.", 35, 25, "Бахо + пляж Зоклет.webp"], ["Lost Paradise — эксклюзив", "Море", "Эксклюзивный вариант отдыха у моря для тех, кто ищет необычные впечатления и красивые пейзажи.", 45, 32, "Lost Paradise — эксклюзив.jpg"], ["Paradise Island", "Море", "Отдых на острове с безлимитными алкогольными напитками согласно предложению. Уточняйте условия перед бронированием.", 75, 55, "Paradise Island.jpg"], ["Дананг: Золотой мост", "Города", "Однодневное путешествие в Дананг к знаменитому Золотому мосту, который словно держат гигантские каменные руки.", 150, 110, "Дананг Золотой мост.jpg"], ["Дананг + Хойан — 2 дня", "Города", "Два дня для знакомства с Данангом и атмосферным Хойаном. Возможность совместить знаменитые места центрального Вьетнама.", 210, 160, "Хойан.jpg"], ["Сайгон — 2 дня", "Города", "Двухдневная поездка в крупнейший город страны. Для тех, кто хочет увидеть динамичный городской Вьетнам.", 200, 150, "Сайгон.jpg"], ["Даклак", "Природа", "Путешествие в регион Даклак — возможность открыть для себя другой Вьетнам, его природу и атмосферу Центрального нагорья.", 145, 110, "Даклак.jpg"], ["Дайвинг — 2 погружения", "Море", "Два погружения для знакомства с подводным миром. Условия участия и требования уточняйте при бронировании.", 95, null, "Дайвинг — 2 погружения.webp"], ["Снорклинг", "Море", "Знакомство с подводным миром у побережья. Хороший выбор для тех, кто хочет посмотреть на жизнь под водой.", 45, null, "Снорклинг.jpg"], ["Обзорная экскурсия по Нячангу", "Города", "Знакомство с Нячангом и его главными впечатлениями. Хороший способ лучше узнать город, в котором проходит ваш отдых.", 30, 23, "Обзорная экскурсия по Нячангу.jpg"], ["Квадроциклы в джунглях", "Активности", "Активное приключение на квадроциклах среди природных пейзажей. Для тех, кому хочется добавить в отпуск драйва.", 55, null, "Квадроциклы в джунглях.jpg"], ["Зиплайн в джунглях", "Активности", "Полёт по тросам среди зелени и природных пейзажей. Возможность взглянуть на джунгли с необычного ракурса.", 55, null, "Зиплайн в джунглях.webp"], ["Квадроциклы + зиплайн", "Активности", "Два активных впечатления в одном предложении: поездка на квадроциклах и зиплайн.", 80, null, "Квадроциклы + зиплайн.jpg"], ["Катамаран", "Море", "Морская прогулка на катамаране — возможность насладиться морем, солнцем и красивыми видами побережья.", 75, 55, "Катамаран.jpg"], ["Вечерний круиз 5★", "Море", "Вечерний круиз формата 5 звёзд. Атмосфера моря и особенный вечер во время отдыха в Нячанге.", 90, 70, "Вечерний круиз 5★.jpg"], ["Jeep Safari", "Активности", "Сафари на джипе для тех, кто хочет добавить в поездку приключений и увидеть окрестности в необычном формате.", 95, 55, "Jeep Safari.webp"], ["I-Resort", "Активности", "Отдых в I-Resort — вариант расслабиться и сменить экскурсионный ритм на спокойный отдых.", 40, 30, "I-Resort.webp"], ["Рыбалка на озере", "Активности", "Выезд на озеро для любителей рыбалки и спокойного отдыха на природе.", 40, 30, "Рыбалка на озере.jpg"], ["Морская рыбалка", "Море", "Выход в море на рыбалку. Подойдёт тем, кто хочет попробовать новый формат морского отдыха.", 70, 50, "Морская рыбалка.webp"], ["Ночная ловля кальмаров", "Море", "Вечерняя морская рыбалка с ловлей кальмаров. Необычный способ провести время на воде после заката.", 70, 50, "Ночная ловля кальмаров.webp"], ["Муйне — 2 дня", "Города", "Двухдневная поездка в Муйне с Sunny Resort и программой «джия тур» по вашему прайсу. Детали уточняйте перед поездкой.", 110, 80, "Муйне — 2 дня.jpg"], ["Coral Trip — южные острова", "Море", "Морская поездка к южным островам. Для тех, кто хочет провести день среди морских пейзажей и островной атмосферы.", 45, 35, "Coral Trip — южные острова.webp"], ["Vinpearl", "Активности", "Поездка в Vinpearl — вариант для яркого дня развлечений и отдыха. Уточняйте актуальный формат посещения и включённые опции.", 45, 35, "Vinpearl.jpg"]];
+const tours = [["Далат (эксклюзивная прогулка)", "Далат", "Прогулка и знакомство с атмосферой горного Далата. Хороший вариант, чтобы сменить морские пейзажи на горные виды и неспешный ритм.", 35, 30, "Далат (эксклюзивная прогулка).jpg"], ["Супер Далат", "Далат", "Путешествие в знаменитый горный город. Выбирайте этот маршрут, если хочется увидеть другую сторону Вьетнама.", 45, 35, "Супер Далат.jpg"], ["Далат The Best", "Далат", "Маршрут для знакомства с Далатом и его яркими впечатлениями. Подойдёт тем, кто хочет посвятить день этому городу.", 49, 39, "Далат The Best.jpg"], ["Далат all in", "Далат", "Лучшие места Далата в одной поездке. Вариант для тех, кто хочет насыщенного знакомства с городом за один день.", 58, 45, "Далат all in.jpg"], ["Далат 2 дня", "Далат", "Два дня для знакомства с горным Вьетнамом без спешки одного дня. Возможность глубже прочувствовать атмосферу Далата.", 99, 75, "Далат 2 дня.jpg"], ["Фанранг — семейная поездка", "Природа", "Семейная поездка в Фанранг с возможностью увидеть капибар. Необычный вариант для отдыха с детьми.", 45, 35, "Фанранг.jpg"], ["Фуйен", "Природа", "Поездка в провинцию Фуйен — для тех, кто хочет увидеть новые пейзажи и открыть для себя ещё одну сторону Вьетнама.", 40, 30, "Фуйен.jpeg"], ["Северные острова: Орхидея + Обезьяний остров", "Море", "Морское направление с посещением острова Орхидей и Обезьяньего острова. День среди островных пейзажей и тропической природы.", 35, 25, "Северные острова Орхидея + Обезьяний остров.jpg"], ["Sea Adventure — 2 острова", "Море", "Морское приключение с посещением двух островов и снорклингом. Для тех, кто хочет провести день на воде и увидеть подводный мир.", 40, 30, "Sea Adventure — 2 острова.jpg"], ["Янгбей", "Природа", "Поездка в природный парк Янгбей: водопады, зелень, крокодилы и горячие источники. Сочетание впечатлений для любителей природы.", 32, 24, "Янгбей.jpg"], ["Бахо + пляж Зоклет", "Природа", "Два разных настроения в одной поездке: природные водопады Бахо и отдых на пляже Зоклет.", 35, 25, "Бахо + пляж Зоклет.webp"], ["Lost Paradise — эксклюзив", "Море", "Эксклюзивный вариант отдыха у моря для тех, кто ищет необычные впечатления и красивые пейзажи.", 45, 32, "Lost Paradise — эксклюзив.jpg"], ["Paradise Island", "Море", "Отдых на острове с безлимитными алкогольными напитками согласно предложению. Уточняйте условия перед бронированием.", 75, 55, null], ["Дананг: Золотой мост", "Города", "Однодневное путешествие в Дананг к знаменитому Золотому мосту, который словно держат гигантские каменные руки.", 150, 110, "Дананг Золотой мост.jpg"], ["Дананг + Хойан — 2 дня", "Города", "Два дня для знакомства с Данангом и атмосферным Хойаном. Возможность совместить знаменитые места центрального Вьетнама.", 210, 160, "Хойан.jpg"], ["Сайгон — 2 дня", "Города", "Двухдневная поездка в крупнейший город страны. Для тех, кто хочет увидеть динамичный городской Вьетнам.", 200, 150, "Сайгон.jpg"], ["Даклак", "Природа", "Путешествие в регион Даклак — возможность открыть для себя другой Вьетнам, его природу и атмосферу Центрального нагорья.", 145, 110, "Даклак.jpg"], ["Дайвинг — 2 погружения", "Море", "Два погружения для знакомства с подводным миром. Условия участия и требования уточняйте при бронировании.", 95, null, "Дайвинг — 2 погружения.webp"], ["Снорклинг", "Море", "Знакомство с подводным миром у побережья. Хороший выбор для тех, кто хочет посмотреть на жизнь под водой.", 45, null, "Снорклинг.jpg"], ["Обзорная экскурсия по Нячангу", "Города", "Знакомство с Нячангом и его главными впечатлениями. Хороший способ лучше узнать город, в котором проходит ваш отдых.", 30, 23, "Обзорная экскурсия по Нячангу.jpg"], ["Квадроциклы в джунглях", "Активности", "Активное приключение на квадроциклах среди природных пейзажей. Для тех, кому хочется добавить в отпуск драйва.", 55, null, "Квадроциклы в джунглях.jpg"], ["Зиплайн в джунглях", "Активности", "Полёт по тросам среди зелени и природных пейзажей. Возможность взглянуть на джунгли с необычного ракурса.", 55, null, "Зиплайн в джунглях.webp"], ["Квадроциклы + зиплайн", "Активности", "Два активных впечатления в одном предложении: поездка на квадроциклах и зиплайн.", 80, null, "Квадроциклы + зиплайн.jpg"], ["Катамаран", "Море", "Морская прогулка на катамаране — возможность насладиться морем, солнцем и красивыми видами побережья.", 75, 55, "Катамаран.jpg"], ["Вечерний круиз 5★", "Море", "Вечерний круиз формата 5 звёзд. Атмосфера моря и особенный вечер во время отдыха в Нячанге.", 90, 70, "Вечерний круиз 5★.jpg"], ["Jeep Safari", "Активности", "Сафари на джипе для тех, кто хочет добавить в поездку приключений и увидеть окрестности в необычном формате.", 95, 55, "Jeep Safari.webp"], ["I-Resort", "Активности", "Отдых в I-Resort — вариант расслабиться и сменить экскурсионный ритм на спокойный отдых.", 40, 30, "I-Resort.webp"], ["Рыбалка на озере", "Активности", "Выезд на озеро для любителей рыбалки и спокойного отдыха на природе.", 40, 30, "Рыбалка на озере.jpg"], ["Морская рыбалка", "Море", "Выход в море на рыбалку. Подойдёт тем, кто хочет попробовать новый формат морского отдыха.", 70, 50, "Морская рыбалка.webp"], ["Ночная ловля кальмаров", "Море", "Вечерняя морская рыбалка с ловлей кальмаров. Необычный способ провести время на воде после заката.", 70, 50, "Ночная ловля кальмаров.webp"], ["Муйне — 2 дня", "Города", "Двухдневная поездка в Муйне с Sunny Resort и программой «джия тур» по вашему прайсу. Детали уточняйте перед поездкой.", 110, 80, "Муйне — 2 дня.jpg"], ["Coral Trip — южные острова", "Море", "Морская поездка к южным островам. Для тех, кто хочет провести день среди морских пейзажей и островной атмосферы.", 45, 35, "Coral Trip — южные острова.webp"], ["Vinpearl", "Активности", "Поездка в Vinpearl — вариант для яркого дня развлечений и отдыха. Уточняйте актуальный формат посещения и включённые опции.", 45, 35, "Vinpearl.jpg"]];
 const cats=["Все","Далат","Море","Природа","Города","Активности"];
 let category="Все",selected="";
 const grid=document.getElementById("grid");
@@ -71,6 +156,95 @@ function setCat(c){category=c;document.querySelectorAll(".filter").forEach(b=>b.
 function openModal(name){selected=name;document.getElementById("modal-tour").textContent="Экскурсия: "+name+". Заполните несколько деталей — откроется WhatsApp с готовым сообщением для менеджера.";document.getElementById("modal").classList.add("show")}
 function closeModal(){document.getElementById("modal").classList.remove("show")}
 function sendRequest(){const n=document.getElementById("client-name").value,d=document.getElementById("client-date").value,c=document.getElementById("client-count").value,note=document.getElementById("client-note").value;const msg=`Здравствуйте! Хочу узнать детали и забронировать экскурсию: ${selected}. Имя: ${n||"не указано"}. Дата: ${d||"не указана"}. Количество человек: ${c||"не указано"}. Пожелания: ${note||"нет"}.`;window.open("https://wa.me/84931607346?text="+encodeURIComponent(msg),"_blank")}
+
+// Currency converter: rates are fetched from a public USD-base exchange-rate endpoint.
+let fxRates = null;
+let fxLastUpdated = "не указано";
+function fxNumber(value, currency) {
+  const digits = currency === "VND" ? 0 : 2;
+  return Number(value).toLocaleString("ru-RU", {maximumFractionDigits: digits});
+}
+function calculateFx() {
+  const amount = Number(document.getElementById("fx-amount").value);
+  const from = document.getElementById("fx-from").value;
+  const to = document.getElementById("fx-to").value;
+  const result = document.getElementById("fx-result");
+  if (!fxRates || !Number.isFinite(amount) || amount < 0 || !fxRates[from] || !fxRates[to]) {
+    result.value = "—";
+    return;
+  }
+  result.value = fxNumber((amount / fxRates[from]) * fxRates[to], to);
+}
+async function loadFxRates() {
+  const status = document.getElementById("fx-status");
+  const button = document.getElementById("fx-refresh");
+  status.textContent = "Обновляем справочный курс…";
+  button.disabled = true;
+  try {
+    const response = await fetch("https://open.er-api.com/v6/latest/USD", {cache: "no-store"});
+    if (!response.ok) throw new Error("Rate service response: " + response.status);
+    const data = await response.json();
+    if (data.result !== "success" || !data.rates || !data.rates.USD || !data.rates.VND) throw new Error("Rates unavailable");
+    fxRates = data.rates;
+    const updated = data.time_last_update_utc ? new Date(data.time_last_update_utc) : null;
+    fxLastUpdated = updated && !Number.isNaN(updated.getTime())
+      ? updated.toLocaleString("ru-RU", {dateStyle:"short", timeStyle:"short", timeZone:"Asia/Ho_Chi_Minh"}) + " (время Вьетнама)"
+      : "не указано";
+    status.textContent = "Справочный курс USD-база" + (updated && !Number.isNaN(updated.getTime()) ? " · обновлён " + updated.toLocaleString("ru-RU", {dateStyle:"short", timeStyle:"short", timeZone:"Asia/Ho_Chi_Minh"}) + " (Нячанг)" : "") + ". Источник: open.er-api.com.";
+    document.getElementById("fx-usd-vnd").textContent = fxNumber(fxRates.VND, "VND") + " VND";
+    document.getElementById("fx-rub-vnd").textContent = fxRates.RUB ? fxNumber(fxRates.VND / fxRates.RUB, "VND") + " VND" : "нет данных";
+    calculateFx();
+  } catch (error) {
+    status.textContent = "Не удалось загрузить онлайн-курс. Попробуйте обновить позже; обменный курс уточняйте непосредственно перед операцией.";
+    document.getElementById("fx-result").value = "—";
+  } finally {
+    button.disabled = false;
+  }
+}
+document.getElementById("fx-amount").addEventListener("input", calculateFx);
+document.getElementById("fx-from").addEventListener("change", calculateFx);
+document.getElementById("fx-to").addEventListener("change", calculateFx);
+document.getElementById("fx-swap").addEventListener("click", () => {
+  const from = document.getElementById("fx-from");
+  const to = document.getElementById("fx-to");
+  const old = from.value;
+  from.value = to.value;
+  to.value = old;
+  calculateFx();
+});
+document.getElementById("fx-refresh").addEventListener("click", loadFxRates);
+function sendFxToWhatsApp() {
+  const amount = document.getElementById("fx-amount").value;
+  const from = document.getElementById("fx-from").value;
+  const to = document.getElementById("fx-to").value;
+  const result = document.getElementById("fx-result").value || "—";
+  const amountText = amount && Number.isFinite(Number(amount)) && Number(amount) >= 0
+    ? fxNumber(Number(amount), from) + " " + from
+    : "сумма не указана";
+  const lines = [
+    "Здравствуйте! Хочу уточнить актуальный курс обмена валюты во Вьетнаме.",
+    "",
+    "Расчёт на сайте Vietnam Today:",
+    amountText + " ≈ " + result + " " + to,
+    ""
+  ];
+  if (fxRates && fxRates.USD && fxRates.VND) {
+    lines.push("Справочно: 1 USD ≈ " + fxNumber(fxRates.VND, "VND") + " VND");
+    if (fxRates.RUB) lines.push("1 RUB ≈ " + fxNumber(fxRates.VND / fxRates.RUB, "VND") + " VND");
+    lines.push("Обновлено: " + fxLastUpdated);
+  } else {
+    lines.push("Онлайн-курс не загрузился — пожалуйста, сообщите актуальный курс.");
+  }
+  lines.push("", "Это справочный онлайн-курс; фактический курс обмена и комиссия могут отличаться.");
+  const url = "https://wa.me/84931607346?text=" + encodeURIComponent(lines.join("\n"));
+  window.open(url, "_blank", "noopener,noreferrer");
+}
+document.getElementById("fx-whatsapp").addEventListener("click", sendFxToWhatsApp);
+document.getElementById("fx-ask").addEventListener("click", () => {
+  window.open("https://t.me/Vietnam_today2026", "_blank", "noopener");
+});
+loadFxRates();
+
 render();
 </script>
 </body></html>
