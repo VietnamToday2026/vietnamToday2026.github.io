@@ -58,6 +58,21 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
 @media(max-width:620px){.fx-card,.currency-article{padding:21px}.fx-control{grid-template-columns:minmax(0,1fr) 92px}.fx-summary{grid-template-columns:1fr 1fr}}
 
 
+
+/* Frequently asked questions */
+.faq-section{background:var(--cream)}
+.faq-list{max-width:900px;margin:0 auto;display:grid;gap:13px}
+.faq-item{background:#fff;border:1px solid #e5e9e2;border-radius:16px;overflow:hidden;box-shadow:0 7px 22px #173b2c08}
+.faq-item summary{list-style:none;cursor:pointer;padding:21px 58px 21px 23px;position:relative;font-weight:800;color:var(--forest);font-size:16px}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:'+';position:absolute;right:22px;top:50%;transform:translateY(-50%);width:27px;height:27px;border-radius:50%;display:grid;place-items:center;background:#edf2ed;color:var(--forest);font-size:20px;font-weight:500}
+.faq-item[open] summary:after{content:'−';background:var(--forest);color:#fff}
+.faq-answer{padding:0 23px 22px;color:#5f6e65;font-size:14px;line-height:1.8}
+.faq-answer p{margin:0 0 10px}.faq-answer p:last-child{margin-bottom:0}
+.faq-answer ul{margin:8px 0;padding-left:20px}.faq-answer li{margin:5px 0}
+.faq-important{background:#f7f5ef;border-left:3px solid var(--gold);padding:12px 15px;border-radius:0 10px 10px 0;margin:12px 0}
+@media(max-width:620px){.faq-item summary{padding:18px 52px 18px 17px;font-size:14px}.faq-answer{padding:0 17px 18px;font-size:13px}}
+
 /* Imported excursion programme details */
 .tour-details{background:#f6f8f4;border-radius:12px;padding:13px 14px;margin:0 0 16px}
 .tour-details strong{display:block;color:var(--forest);font-size:11px;letter-spacing:.5px;text-transform:uppercase;margin-bottom:8px}
@@ -70,7 +85,7 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
 <body>
 <header><div class="wrap nav">
 <a class="brand" href="#" aria-label="Vietnam Today — на главную"><img class="brand-logo" src="images/vietnam-today-logo.jpg" alt="Логотип Vietnam Today" referrerpolicy="no-referrer" onerror="this.onerror=null;this.style.display='none'"><span class="brand-copy">VIETNAM TODAY<small>TRAVEL · NHA TRANG</small></span></a>
-<nav id="nav"><a href="#tours">Экскурсии</a><a href="#why">Почему мы</a><a href="#combo">Комбо</a><a href="#currency">Обмен валют</a><a href="#contacts">Контакты</a></nav>
+<nav id="nav"><a href="#tours">Экскурсии</a><a href="#why">Почему мы</a><a href="#combo">Комбо</a><a href="#currency">Обмен валют</a><a href="#faq">Вопросы</a><a href="#contacts">Контакты</a></nav>
 <a class="navbtn" href="https://wa.me/84931607346">Подобрать экскурсию</a><button class="menu" onclick="document.getElementById('nav').classList.toggle('show')" aria-label="Меню">☰</button>
 </div></header>
 <section class="hero"><div class="wrap hero-layout">
@@ -145,9 +160,55 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
   </div>
 </section>
 
+
+<section class="section faq-section" id="faq">
+  <div class="wrap">
+    <div class="section-head">
+      <div class="kicker">Всё важное перед бронированием</div>
+      <h2>Часто задаваемые вопросы</h2>
+      <p>Ответы на главные вопросы об экскурсиях, оплате и условиях поездки.</p>
+    </div>
+    <div class="faq-list">
+      <details class="faq-item" open>
+        <summary>Что включено в стоимость?</summary>
+        <div class="faq-answer">
+          <p>В стоимость экскурсии включено:</p>
+          <ul>
+            <li>Русскоязычный гид;</li>
+            <li>Вкусное питание;</li>
+            <li>Трансфер от отеля и обратно;</li>
+            <li>Бутылка воды;</li>
+            <li>Все входные билеты на локации.</li>
+          </ul>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Какие правила отмены и переноса?</summary>
+        <div class="faq-answer">
+          <p><strong>Отмена тура:</strong> при отказе от тура за 36 часов до поездки компания удерживает 100% стоимости тура.</p>
+          <p><strong>В день поездки и в последующие дни</strong> перенос тура и возврат денежных средств невозможны.</p>
+          <div class="faq-important">
+            <p><strong>Форс-мажор</strong></p>
+            <p>Тур может быть изменён или отменён из-за природных катастроф, эпидемий и других обстоятельств, не зависящих от компании. В таких случаях возможен полный возврат средств или перенос тура.</p>
+          </div>
+          <p><strong>Если вы не можете поехать по причине болезни</strong> — возврат возможен при предоставлении медицинских документов.</p>
+          <p><strong>Важно:</strong> небольшой дождь не является причиной для отмены тура.</p>
+        </div>
+      </details>
+      <details class="faq-item">
+        <summary>Нужна ли предоплата?</summary>
+        <div class="faq-answer">
+          <p>Да. Чтобы заранее забронировать экскурсию, необходимо внести депозит в размере <strong>50–100% от стоимости экскурсии</strong>. Предоплату можно внести наличными или переводом.</p>
+          <p>Оставшуюся сумму нужно будет оплатить гиду в день экскурсии в донгах (VND).</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
 <section class="section contact" id="contacts"><div class="wrap contact-grid"><div><div class="eyebrow">Давайте спланируем ваш отдых</div><h2>Ваш Вьетнам<br>начинается с сообщения</h2><p>Расскажите, сколько дней вы отдыхаете и что вам интересно. Поможем сориентироваться по экскурсиям и ответим на вопросы.</p><div class="contact-links"><a href="https://wa.me/84931607346">Написать в WhatsApp</a><a href="https://t.me/Vietnam_today2026">Telegram</a><a href="https://www.instagram.com/vietnam_today2026/">Instagram</a></div></div><div class="details"><div class="detail"><small>Телефон / WhatsApp</small>+84 93 160 73 46</div><div class="detail"><small>Telegram</small>@Vietnam_today2026</div><div class="detail"><small>Instagram</small>@vietnam_today2026</div></div></div></section>
 </main>
-<footer class="footer"><div class="wrap"><span><img src="images/vietnam-today-logo.jpg" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.style.display='none'" style="width:28px;height:28px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:8px;border:1px solid var(--gold)">© 2026 VIETNAM TODAY · NHA TRANG</span><span><a href="#currency">Обмен валюты</a> · Цены в USD. Актуальность, детали и наличие мест уточняйте перед бронированием.</span></div></footer>
+<footer class="footer"><div class="wrap"><span><img src="images/vietnam-today-logo.jpg" alt="" referrerpolicy="no-referrer" onerror="this.onerror=null;this.style.display='none'" style="width:28px;height:28px;object-fit:cover;border-radius:50%;vertical-align:middle;margin-right:8px;border:1px solid var(--gold)">© 2026 VIETNAM TODAY · NHA TRANG</span><span><a href="#currency">Обмен валюты</a> · <a href="#faq">Частые вопросы</a> · Цены в USD. Актуальность, детали и наличие мест уточняйте перед бронированием.</span></div></footer>
 <a class="float-wa" href="https://wa.me/84931607346">WhatsApp ↗</a>
 <div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modal-card"><button class="close" onclick="closeModal()" aria-label="Закрыть">×</button><h2>Заявка на экскурсию</h2><p id="modal-tour">Заполните несколько деталей — откроется WhatsApp с готовым сообщением для менеджера.</p><label>Ваше имя</label><input id="client-name" placeholder="Как к вам обращаться?"><label>Желаемая дата</label><input id="client-date" type="date"><label>Количество человек</label><input id="client-count" type="number" min="1" placeholder="Например, 2"><label>Пожелания или вопросы</label><textarea id="client-note" placeholder="Например, едем с ребёнком"></textarea><button class="book" style="margin-top:17px" onclick="sendRequest()">Продолжить в WhatsApp →</button></div></div>
 <script>
