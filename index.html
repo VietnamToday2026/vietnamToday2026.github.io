@@ -80,6 +80,117 @@ header{position:sticky;top:0;z-index:30;background:#103c35f5;color:#fff;backdrop
 .tour-details li{font-size:11px;line-height:1.45;color:#607067}
 .tour-details .details-note{font-size:11px;line-height:1.5;color:#718078;margin:0}
 
+
+/* ===== VIETNAM TODAY — ГОЛУБОЙ, БЕЛЫЙ И МОРКОВНЫЙ ===== */
+:root{
+  --forest:#168FC4;
+  --forest2:#35B5E8;
+  --gold:#F28C28;
+  --cream:#F3FAFE;
+  --ink:#193849;
+  --muted:#647D8B;
+  --white:#fff;
+}
+
+/* Общая палитра */
+body{background:#F3FAFE;color:#193849}
+header{background:rgba(22,143,196,.97);color:#fff}
+.brand-logo{border-color:#F28C28}
+.brand small,nav a:hover{color:#FFD09C}
+.navbtn,.btn{background:#F28C28;color:#fff}
+.navbtn:hover,.btn:hover{background:#DE7415}
+
+/* Первый экран */
+.hero{
+  background:radial-gradient(ellipse at 78% 45%,#55C8F1 0,#168FC4 55%,#0875A8 100%);
+  color:#fff
+}
+.eyebrow{color:#FFD09C}
+.proof{color:#EAF8FF}
+.proof span:before{color:#F28C28}
+.hero-visual:before{
+  border-color:#FFFFFF55;
+  box-shadow:0 0 0 22px #FFFFFF15,0 0 0 44px #FFFFFF09
+}
+
+/* Заголовки, комбо и фильтры */
+.kicker{color:#168FC4}
+.offer{background:#168FC4;color:#fff}
+.offer p,.offer ul{color:#EAF8FF}
+.offer-price{color:#FFD09C}
+.search:focus{border-color:#35B5E8}
+.filter.active,.filter:hover{
+  background:#168FC4;color:#fff;border-color:#168FC4
+}
+
+/* Карточки экскурсий */
+.tour-img{background:linear-gradient(135deg,#168FC4,#F28C28)}
+.tour-img.image-missing:after{
+  background:linear-gradient(135deg,#168FC4,#0875A8)
+}
+.tag{color:#0875A8}
+.price strong{color:#168FC4}
+.book{background:#168FC4;color:#fff}
+.book:hover{background:#0875A8}
+.tour{box-shadow:0 8px 28px #168FC410}
+.tour:hover{box-shadow:0 16px 35px #168FC425}
+
+/* Преимущества и фотографии */
+.feature{background:#fff}
+.real{background:#E3F5FD}
+.real p{color:#647D8B}
+.real ul{color:#38596A}
+
+/* Обмен валюты */
+.currency-section{background:#E3F5FD}
+.fx-card,.currency-article{
+  background:#fff;border-color:#D4EAF4;
+  box-shadow:0 12px 32px #168FC410
+}
+.fx-card h3,.currency-article h3{color:#168FC4}
+.fx-control input:focus,.fx-control select:focus{border-color:#35B5E8}
+.fx-control input[readonly]{background:#F0F9FD;color:#168FC4}
+.fx-swap{color:#168FC4}
+.fx-actions button{background:#168FC4;color:#fff}
+.fx-actions button.secondary{background:#E3F5FD;color:#168FC4}
+.fx-actions .fx-whatsapp{
+  background:#F28C28;color:#fff;
+  box-shadow:0 8px 20px #F28C2822
+}
+.fx-actions .fx-whatsapp:hover{background:#DE7415}
+.fx-summary div,.currency-article .article-note{
+  background:#F0F9FD
+}
+.fx-summary strong{color:#168FC4}
+.currency-article p,.currency-article li{color:#647D8B}
+
+/* Вопросы и ответы */
+.faq-section{background:#F3FAFE}
+.faq-item{border-color:#D9EDF6}
+.faq-item summary{color:#168FC4}
+.faq-item summary:after{background:#E3F5FD;color:#168FC4}
+.faq-item[open] summary:after{background:#168FC4;color:#fff}
+.faq-important{background:#FFF3E6;border-left-color:#F28C28}
+
+/* Программа экскурсий */
+.tour-details{background:#EFF8FC}
+.tour-details strong{color:#168FC4}
+
+/* Контакты и подвал */
+.contact{background:#168FC4;color:#fff}
+.contact p{color:#EAF8FF}
+.detail small{color:#FFD09C}
+.footer{background:#075477;color:#EAF8FF}
+.close{background:#E3F5FD;color:#168FC4}
+
+/* Мобильное меню */
+@media(max-width:620px){
+  nav{background:#168FC4}
+}
+/* Зелёную кнопку WhatsApp оставляем узнаваемой */
+.float-wa{background:#1FBF68}
+/* ===== КОНЕЦ НОВОЙ ЦВЕТОВОЙ ТЕМЫ ===== */
+
 </style>
 </head>
 <body>
